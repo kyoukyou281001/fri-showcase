@@ -53,7 +53,11 @@ Fri. は、親しい二人が日常の思いや考えを、自分たちのペー
 
 認証された二人だけが共有空間を利用できるよう、Supabaseの認証機能とRLSを使用しています。
 
-**4. 生成AIを活用した開発**
+**4. 時間帯に合わせた背景色の変化**
+
+朝・昼・夜の時間帯に合わせて背景色が自然に変化し、落ち着いた雰囲気で利用できるようにしました。
+
+**5. 生成AIを活用した開発**
 
 生成AIと対話しながら設計から実装まで取り組み、動作確認や改善を繰り返しました。
 
@@ -64,13 +68,25 @@ Fri. は、親しい二人が日常の思いや考えを、自分たちのペー
 身近な課題からアイデアを考え、Webアプリとして実現し、実際の使用感を確かめながら改善する経験ができました。
 
 ## スクリーンショット
+※掲載している画像は、紹介用に作成したサンプル画面です。実際の利用者とのやり取りや個人情報は含まれていません。
 
-<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 17 23" src="https://github.com/user-attachments/assets/e200b521-4e55-4901-b25b-87b587e68602" />
-<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 17 13" src="https://github.com/user-attachments/assets/af081d4c-1f38-4d8f-a7b8-a137d8f1c119" <img width="499" height="709" alt="スクリーンショット 2026-12-02 22 18 02" src="https://github.com/user-attachments/assets/0284dc44-3511-4df4-9dd9-97636628afd4" /><img width="499" height="709" alt="スクリーンショット 2026-12-02 22 19 11" src="https://github.com/user-attachments/assets/afd6e165-cdc2-481f-af9b-bc6ef84e5943" />
+**・手紙の閲覧**
 
+<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 17 13" src="https://github.com/user-attachments/assets/af081d4c-1f38-4d8f-a7b8-a137d8f1c119"  /><img width="499" height="709" alt="スクリーンショット 2026-12-02 22 17 23" src="https://github.com/user-attachments/assets/e200b521-4e55-4901-b25b-87b587e68602" />
+
+**・ひきだし**
+
+<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 18 02" src="https://github.com/user-attachments/assets/0284dc44-3511-4df4-9dd9-97636628afd4" />
+
+**・ふたりのらくがき**
+
+<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 19 11" src="https://github.com/user-attachments/assets/afd6e165-cdc2-481f-af9b-bc6ef84e5943" />
+
+**・ふたりの手帳**
 
 <img width="475" height="654" alt="スクリーンショット 2026-12-02 22 21 00" src="https://github.com/user-attachments/assets/b9ce30d4-5522-4f8d-b208-e9f4825f2751" />
-<img width="491" height="694" alt="スクリーンショット 2026-12-02 22 19 43" src="https://github.com/user-attachments/assets/a2b4102c-e6ac-46e0-bb3a-70e6e6976a04" />
+
+
 
 ## 公開について
 
