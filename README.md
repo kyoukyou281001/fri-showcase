@@ -65,7 +65,12 @@ Fri. は、親しい二人が日常の思いや考えを、自分たちのペー
 
 ## スクリーンショット
 
-※ここにデモ用データを使用した画面画像を掲載します。
+<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 17 23" src="https://github.com/user-attachments/assets/e200b521-4e55-4901-b25b-87b587e68602" />
+<img width="499" height="709" alt="スクリーンショット 2026-12-02 22 17 13" src="https://github.com/user-attachments/assets/af081d4c-1f38-4d8f-a7b8-a137d8f1c119" <img width="499" height="709" alt="スクリーンショット 2026-12-02 22 18 02" src="https://github.com/user-attachments/assets/0284dc44-3511-4df4-9dd9-97636628afd4" /><img width="499" height="709" alt="スクリーンショット 2026-12-02 22 19 11" src="https://github.com/user-attachments/assets/afd6e165-cdc2-481f-af9b-bc6ef84e5943" />
+
+
+<img width="475" height="654" alt="スクリーンショット 2026-12-02 22 21 00" src="https://github.com/user-attachments/assets/b9ce30d4-5522-4f8d-b208-e9f4825f2751" />
+<img width="491" height="694" alt="スクリーンショット 2026-12-02 22 19 43" src="https://github.com/user-attachments/assets/a2b4102c-e6ac-46e0-bb3a-70e6e6976a04" />
 
 ## 公開について
 
